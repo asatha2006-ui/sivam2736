@@ -1,2 +1,0 @@
-username:asatha2006_db_user
-pass:ITACHI@2736
